@@ -75,6 +75,31 @@ gh repo create sxp-kanban --public --source=. --remote=origin --push
 
 ## 🔄 Para clonar el repositorio en otra máquina
 
+### Opción A: Usando NPM (Recomendado)
+
+```bash
+# Clonar el repositorio
+git clone https://github.com/TU_USUARIO/sxp-kanban.git
+
+# Entrar al directorio
+cd sxp-kanban
+
+# Instalar dependencias
+npm install
+
+# Configurar variables de entorno
+cp .env.example .env
+# Editar .env con tus valores
+
+# Configurar base de datos
+npx prisma db push
+
+# Iniciar servidor
+npm run dev
+```
+
+### Opción B: Usando Bun
+
 ```bash
 # Clonar el repositorio
 git clone https://github.com/TU_USUARIO/sxp-kanban.git
@@ -104,7 +129,7 @@ bun run dev
 
 2. **Base de datos**: El archivo de base de datos `db/custom.db` contiene tus datos locales. Se excluye del repositorio. Cada instalación tendrá su propia base de datos.
 
-3. **Dependencias**: Las dependencias (`node_modules`) no se suben. Se instalan automáticamente al ejecutar `bun install`.
+3. **Dependencias**: Las dependencias (`node_modules`) no se suben. Se instalan automáticamente al ejecutar `npm install` o `bun install`.
 
 4. **Historial de commits**: El repositorio tiene 3 commits:
    - Initial commit

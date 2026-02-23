@@ -51,6 +51,21 @@ Una aplicación web completa para practicar la metodología **SXP (eXtreme Progr
 
 ## 🚀 Instalación
 
+### Con NPM (Recomendado para la mayoría de usuarios)
+
+```bash
+# Instalar dependencias
+npm install
+
+# Configurar base de datos
+npx prisma db push
+
+# Iniciar servidor de desarrollo
+npm run dev
+```
+
+### Con Bun (Más rápido, opcional)
+
 ```bash
 # Instalar dependencias
 bun install
@@ -63,6 +78,20 @@ bun run dev
 ```
 
 Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
+
+---
+
+## 📝 Comandos Disponibles
+
+| Comando | NPM | Bun | Descripción |
+|---------|-----|-----|-------------|
+| Instalar dependencias | `npm install` | `bun install` | Instala todas las dependencias del proyecto |
+| Desarrollo | `npm run dev` | `bun run dev` | Inicia el servidor en modo desarrollo |
+| Producción | `npm run build` | `bun run build` | Construye la aplicación para producción |
+| Iniciar prod | `npm start` | `bun start` | Inicia el servidor en modo producción |
+| Linter | `npm run lint` | `bun run lint` | Verifica la calidad del código |
+| DB Push | `npx prisma db push` | `bun run db:push` | Sincroniza el esquema con la BD |
+| DB Generate | `npx prisma generate` | `bun run db:generate` | Genera el cliente Prisma |
 
 ## 📖 Uso
 
