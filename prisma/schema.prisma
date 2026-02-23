@@ -13,20 +13,25 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
-model User {
-  id        String   @id @default(cuid())
-  email     String   @unique
-  name      String?
-  createdAt DateTime @default(now())
-  updatedAt DateTime @updatedAt
+model Feature {
+  id               String   @id @default(cuid())
+  title            String
+  description      String?
+  storyPoints      Int      @default(1)
+  estimatedHours   Float    @default(0)
+  actualHours      Float?
+  status           String   @default("backlog") // backlog, todo, in-progress, testing, done
+  priority         String   @default("medium")  // low, medium, high, critical
+  aiEstimation     String?
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
 }
 
-model Post {
-  id        String   @id @default(cuid())
-  title     String
-  content   String?
-  published Boolean  @default(false)
-  authorId  String
-  createdAt DateTime @default(now())
-  updatedAt DateTime @updatedAt
+model ProjectSettings {
+  id              String   @id @default(cuid())
+  projectName     String   @default("Mi Proyecto SXP")
+  hourlyRate      Float    @default(50)
+  pointToHourRatio Float   @default(1.5)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
 }
