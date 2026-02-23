@@ -1,141 +1,188 @@
-# 🚀 Welcome to Z.ai Code Scaffold
+# ⚡ SXP Kanban - Tu Ingeniero de Software Personal con IA
 
-A modern, production-ready web application scaffold powered by cutting-edge technologies, designed to accelerate your development with [Z.ai](https://chat.z.ai)'s AI-powered coding assistance.
+Una aplicación web completa para practicar la metodología **SXP (eXtreme Programming)** con tablero Kanban y cálculo de costos en tiempo real. Tu asistente de IA te ayuda a estimar funcionalidades como un ingeniero de software experimentado.
 
-## ✨ Technology Stack
+## 🎯 Características
 
-This scaffold provides a robust foundation built with:
+### 📋 Tablero Kanban Interactivo
+- **5 Columnas XP**: Backlog, Por Hacer, En Progreso, Pruebas, Hecho
+- Movimiento fluido de funcionalidades entre estados
+- Ordenamiento automático por prioridad
 
-### 🎯 Core Framework
-- **⚡ Next.js 16** - The React framework for production with App Router
-- **📘 TypeScript 5** - Type-safe JavaScript for better developer experience
-- **🎨 Tailwind CSS 4** - Utility-first CSS framework for rapid UI development
+### 💰 Sistema de Costos Dinámico
+- Configuración de tarifa por hora personalizada ($10 - $200)
+- Ratio ajustable de Story Points a horas (0.5h - 5h)
+- Cálculo automático de costos por funcionalidad
+- Dashboard con métricas financieras en tiempo real
 
-### 🧩 UI Components & Styling
-- **🧩 shadcn/ui** - High-quality, accessible components built on Radix UI
-- **🎯 Lucide React** - Beautiful & consistent icon library
-- **🌈 Framer Motion** - Production-ready motion library for React
-- **🎨 Next Themes** - Perfect dark mode in 2 lines of code
+### 🎯 Gestión de Funcionalidades
+- **Story Points** usando escala Fibonacci (1, 2, 3, 5, 8, 13)
+- Estimación de horas automática basada en story points
+- Prioridades: Baja, Media, Alta, Crítica
+- Registro de horas reales para comparación con estimaciones
 
-### 📋 Forms & Validation
-- **🎣 React Hook Form** - Performant forms with easy validation
-- **✅ Zod** - TypeScript-first schema validation
+### 🤖 IA para Estimaciones Inteligentes
+- Análisis automático de complejidad técnica
+- Sugerencias de Story Points más precisas
+- Identificación de riesgos y consideraciones
+- Consejos específicos de metodología XP
 
-### 🔄 State Management & Data Fetching
-- **🐻 Zustand** - Simple, scalable state management
-- **🔄 TanStack Query** - Powerful data synchronization for React
-- **🌐 Fetch** - Promise-based HTTP request
+### 📊 Dashboard y Métricas
+- Costo total del proyecto
+- Costo de funcionalidades completadas
+- Horas estimadas vs horas reales
+- Distribución de costos por estado
+- Progreso en porcentaje
+- Tabla detallada de todas las funcionalidades
 
-### 🗄️ Database & Backend
-- **🗄️ Prisma** - Next-generation TypeScript ORM
-- **🔐 NextAuth.js** - Complete open-source authentication solution
+### 💾 Persistencia de Datos
+- Base de datos SQLite con Prisma ORM
+- Datos guardados automáticamente
+- Configuraciones de proyecto personalizables
 
-### 🎨 Advanced UI Features
-- **📊 TanStack Table** - Headless UI for building tables and datagrids
-- **🖱️ DND Kit** - Modern drag and drop toolkit for React
-- **📊 Recharts** - Redefined chart library built with React and D3
-- **🖼️ Sharp** - High performance image processing
+## 🛠 Tecnologías Utilizadas
 
-### 🌍 Internationalization & Utilities
-- **🌍 Next Intl** - Internationalization library for Next.js
-- **📅 Date-fns** - Modern JavaScript date utility library
-- **🪝 ReactUse** - Collection of essential React hooks for modern development
+- **Framework**: Next.js 16 con App Router
+- **Lenguaje**: TypeScript 5
+- **Estilos**: Tailwind CSS 4 + shadcn/ui
+- **Base de Datos**: SQLite + Prisma ORM
+- **IA**: z-ai-web-dev-sdk para estimaciones
+- **Iconos**: Lucide React
 
-## 🎯 Why This Scaffold?
-
-- **🏎️ Fast Development** - Pre-configured tooling and best practices
-- **🎨 Beautiful UI** - Complete shadcn/ui component library with advanced interactions
-- **🔒 Type Safety** - Full TypeScript configuration with Zod validation
-- **📱 Responsive** - Mobile-first design principles with smooth animations
-- **🗄️ Database Ready** - Prisma ORM configured for rapid backend development
-- **🔐 Auth Included** - NextAuth.js for secure authentication flows
-- **📊 Data Visualization** - Charts, tables, and drag-and-drop functionality
-- **🌍 i18n Ready** - Multi-language support with Next Intl
-- **🚀 Production Ready** - Optimized build and deployment settings
-- **🤖 AI-Friendly** - Structured codebase perfect for AI assistance
-
-## 🚀 Quick Start
+## 🚀 Instalación
 
 ```bash
-# Install dependencies
+# Instalar dependencias
 bun install
 
-# Start development server
+# Configurar base de datos
+bun run db:push
+
+# Iniciar servidor de desarrollo
 bun run dev
-
-# Build for production
-bun run build
-
-# Start production server
-bun start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to see your application running.
+Abre [http://localhost:3000](http://localhost:3000) en tu navegador.
 
-## 🤖 Powered by Z.ai
+## 📖 Uso
 
-This scaffold is optimized for use with [Z.ai](https://chat.z.ai) - your AI assistant for:
+### 1. Configurar tu Proyecto
+- Haz clic en "Configurar Precios"
+- Ajusta tu tarifa por hora
+- Define el ratio de Story Points a horas
+- Personaliza el nombre del proyecto
 
-- **💻 Code Generation** - Generate components, pages, and features instantly
-- **🎨 UI Development** - Create beautiful interfaces with AI assistance  
-- **🔧 Bug Fixing** - Identify and resolve issues with intelligent suggestions
-- **📝 Documentation** - Auto-generate comprehensive documentation
-- **🚀 Optimization** - Performance improvements and best practices
+### 2. Agregar Funcionalidades
+- Clic en "Nueva Funcionalidad"
+- Describe lo que quieres construir
+- Ajusta Story Points (escala Fibonacci)
+- Establece la prioridad
 
-Ready to build something amazing? Start chatting with Z.ai at [chat.z.ai](https://chat.z.ai) and experience the future of AI-powered development!
+### 3. Usar la IA para Estimaciones
+- Clic en "AI Estimación" en cualquier funcionalidad
+- La IA analiza complejidad y riesgos
+- Recibe sugerencias de Story Points y horas
+- Revisa la justificación detallada
 
-## 📁 Project Structure
+### 4. Gestionar el Flujo de Trabajo
+- Usa el menú (⋮) para mover funcionalidades
+- Sigue el flujo XP: Backlog → Por Hacer → En Progreso → Pruebas → Hecho
+- Registra horas reales al completar
+
+### 5. Analizar Métricas
+- Ve a "Dashboard y Métricas"
+- Revisa costos totales y por estado
+- Compara tiempo estimado vs real
+- Identifica áreas de mejora
+
+## 📁 Estructura del Proyecto
 
 ```
 src/
-├── app/                 # Next.js App Router pages
-├── components/          # Reusable React components
-│   └── ui/             # shadcn/ui components
-├── hooks/              # Custom React hooks
-└── lib/                # Utility functions and configurations
+├── app/
+│   ├── api/
+│   │   ├── features/           # API CRUD de funcionalidades
+│   │   ├── settings/           # API de configuración
+│   │   └── ai-estimate/        # API de estimación con IA
+│   └── page.tsx                # Página principal (Tablero Kanban)
+├── components/
+│   └── ui/                     # Componentes shadcn/ui
+├── lib/
+│   └── db.ts                   # Cliente Prisma
+└── ...
+prisma/
+└── schema.prisma               # Esquema de base de datos
 ```
 
-## 🎨 Available Features & Components
+## 🗄️ Base de Datos
 
-This scaffold includes a comprehensive set of modern web development tools:
+### Modelos
 
-### 🧩 UI Components (shadcn/ui)
-- **Layout**: Card, Separator, Aspect Ratio, Resizable Panels
-- **Forms**: Input, Textarea, Select, Checkbox, Radio Group, Switch
-- **Feedback**: Alert, Toast (Sonner), Progress, Skeleton
-- **Navigation**: Breadcrumb, Menubar, Navigation Menu, Pagination
-- **Overlay**: Dialog, Sheet, Popover, Tooltip, Hover Card
-- **Data Display**: Badge, Avatar, Calendar
+**Feature**
+- id: Identificador único
+- title: Título de la funcionalidad
+- description: Descripción detallada
+- storyPoints: Puntos de historia (Fibonacci)
+- estimatedHours: Horas estimadas
+- actualHours: Horas reales (opcional)
+- status: Estado en el flujo XP
+- priority: Nivel de prioridad
+- aiEstimation: Análisis de IA (opcional)
 
-### 📊 Advanced Data Features
-- **Tables**: Powerful data tables with sorting, filtering, pagination (TanStack Table)
-- **Charts**: Beautiful visualizations with Recharts
-- **Forms**: Type-safe forms with React Hook Form + Zod validation
+**ProjectSettings**
+- id: Identificador único
+- projectName: Nombre del proyecto
+- hourlyRate: Tarifa por hora
+- pointToHourRatio: Ratio SP a horas
 
-### 🎨 Interactive Features
-- **Animations**: Smooth micro-interactions with Framer Motion
-- **Drag & Drop**: Modern drag-and-drop functionality with DND Kit
-- **Theme Switching**: Built-in dark/light mode support
+## 🎨 Principios de XP Implementados
 
-### 🔐 Backend Integration
-- **Authentication**: Ready-to-use auth flows with NextAuth.js
-- **Database**: Type-safe database operations with Prisma
-- **API Client**: HTTP requests with Fetch + TanStack Query
-- **State Management**: Simple and scalable with Zustand
+1. **Planning Game**: Estimación con Story Points
+2. **Small Releases**: División en funcionalidades manejables
+3. **Metaphor**: Estructura clara del proyecto
+4. **Simple Design**: Interfaz intuitiva y funcional
+5. **Testing**: Columna dedicada a pruebas
+6. **Refactoring**: Revisión y ajuste de estimaciones con IA
+7. **Pair Programming**: Asistencia de IA como par virtual
+8. **Collective Ownership**: Visibilidad completa del proyecto
+9. **Continuous Integration**: Actualización en tiempo real
+10. **Sustainable Pace**: Seguimiento de horas reales vs estimadas
 
-### 🌍 Production Features
-- **Internationalization**: Multi-language support with Next Intl
-- **Image Optimization**: Automatic image processing with Sharp
-- **Type Safety**: End-to-end TypeScript with Zod validation
-- **Essential Hooks**: 100+ useful React hooks with ReactUse for common patterns
+## 🔧 Configuración de Variables de Entorno
 
-## 🤝 Get Started with Z.ai
+Crea un archivo `.env` en la raíz del proyecto:
 
-1. **Clone this scaffold** to jumpstart your project
-2. **Visit [chat.z.ai](https://chat.z.ai)** to access your AI coding assistant
-3. **Start building** with intelligent code generation and assistance
-4. **Deploy with confidence** using the production-ready setup
+```env
+DATABASE_URL="file:./db/custom.db"
+ZAI_API_KEY="tu-api-key-aqui"
+```
+
+## 📝 Notas Importantes
+
+- La aplicación usa **localStorage** como fallback y **SQLite** como persistencia principal
+- Las estimaciones de IA requieren una API key válida de z-ai-web-dev-sdk
+- Los datos se guardan automáticamente en la base de datos
+- El archivo de base de datos se encuentra en `db/custom.db`
+
+## 🤝 Contribuciones
+
+Este proyecto está diseñado para uso personal, pero si deseas mejorarlo:
+1. Haz fork del repositorio
+2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
+3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
+4. Push a la rama (`git push origin feature/AmazingFeature`)
+5. Abre un Pull Request
+
+## 📄 Licencia
+
+Este proyecto es de uso personal. Siéntete libre de adaptarlo a tus necesidades.
+
+## 🙏 Agradecimientos
+
+- Desarrollado con la ayuda de [Z.ai](https://chat.z.ai)
+- UI components de [shadcn/ui](https://ui.shadcn.com)
+- Iconos de [Lucide](https://lucide.dev)
 
 ---
 
-Built with ❤️ for the developer community. Supercharged by [Z.ai](https://chat.z.ai) 🚀
+**¡Construido con ❤️ para practicar XP y mejorar tus habilidades de estimación!** 🚀
